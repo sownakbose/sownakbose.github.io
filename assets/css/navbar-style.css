@@ -192,6 +192,18 @@ nav .wrap-core-nav-list .menu li:hover a::after {
     width: calc(100% - 50px);
 }
 
+/* Slightly tighter spacing on wide desktops so all nine items fit on one row */
+@media (min-width: 1200px) {
+    nav .wrap-core-nav-list .menu li a {
+        padding: 20px 20px;
+    }
+
+    nav .wrap-core-nav-list .menu li.active a::after,
+    nav .wrap-core-nav-list .menu li:hover a::after {
+        width: calc(100% - 40px);
+    }
+}
+
 /* Tighten nav spacing on small desktops so all items fit on one row */
 @media (min-width: 993px) and (max-width: 1199px) {
     nav .wrap-core-nav-list .menu li a {

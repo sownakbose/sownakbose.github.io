@@ -1065,16 +1065,19 @@ nav.scrolled .menu li a:active {
 /*=======================================================
 			OUTREACH:
 ========================================================*/
-#outreach {
+#outreach,
+#teaching {
 	padding: 60px 0;
 	text-align: center;
 }
 
-#outreach h2 {
+#outreach h2,
+#teaching h2 {
 	margin-bottom: 80px;
 }
 
-#outreach h2:after {
+#outreach h2:after,
+#teaching h2:after {
 	top: -23px;
 	content: "";
 	position: relative;
@@ -1638,6 +1641,12 @@ footer a:active {
 	grid-template-columns: repeat(3, 1fr);
 	gap: 30px;
 	margin-top: 40px;
+}
+
+/* A section with a single card: centre it rather than filling one of three columns. */
+.outreach-grid-single {
+	grid-template-columns: minmax(0, 560px);
+	justify-content: center;
 }
 
 .outreach-card {
